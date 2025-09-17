@@ -1,0 +1,1 @@
+Welcome to the TraderZones_behavior_tracker_google_script wiki!
